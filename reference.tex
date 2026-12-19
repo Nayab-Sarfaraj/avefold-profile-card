@@ -1,0 +1,263 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+
+
+\begin{center}
+    \textbf{\Huge \scshape Nayab Sarfaraj} \\ \vspace{1pt}
+    \small +91 958-008-1529 $|$ \href{nayabsarfaraj@gmail.com}{\underline{nayabsarfaraj@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/nayab-sarfaraj-856a70258/}{\underline{linkedin.com/in/nayab-sarfaraj}} $|$
+    \href{https://github.com/Nayab-Sarfaraj}{\underline{github.com/Nayab-Sarfaraj}}
+\end{center}
+
+
+
+\section{Summary}
+% \resumeItemListStart
+\resumeItem{\textbf{AI Agent Evaluation Engineer} (\textbf{Python} · \textbf{LLMs} · \textbf{Prompt Engineering}) with \textbf{2 year of production experience} at a \textbf{US-based SaaS startup}, building \textbf{evaluation datasets} and \textbf{benchmarks} to test \textbf{AI agent} performance and \textbf{agentic workflows}.
+}
+      % \resumeItemListEnd 
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Stack}{: \textbf{Python}, \textbf{TypeScript}, \textbf{JavaScript}, Go, \textbf{MERN Stack} (MongoDB, Express.js, React, Node.js), \textbf{React Native}, \textbf{Next.js}, HTML/CSS, \textbf{Java}, \textbf{C++}} \\
+     \textbf{Backend}{: \textbf{Node.js}, \textbf{Express.js}, \textbf{REST APIs}, JWT Auth, \textbf{BullMQ}, \textbf{Message Queues}, Zod, \textbf{FastAPI}, Data Pipelines, \textbf{API Automation}, \textbf{Software Testing}} \\
+     \textbf{Database}{: \textbf{MongoDB}, \textbf{PostgreSQL}, MySQL, \textbf{Redis}, Supabase, \textbf{Evaluation Datasets}}\\
+     \textbf{Cloud \& DevOps}{: \textbf{Git}, GitHub, \textbf{GCP}, \textbf{AWS}, \textbf{CI/CD}, \textbf{Docker}, \textbf{Test Environments}}\\
+     \textbf{AI \& Integrations}{: LLM Integration, Inngest, NextAuth.js, Async workflows, Google OAuth, Streaming UI, \textbf{RAG}, \textbf{LangChain}, \textbf{Prompt Engineering}, \textbf{Pinecone}, \textbf{Razorpay}, AI Evaluation, Rubric Writing, Code Review, \textbf{ChatGPT}, \textbf{LLMs}, \textbf{AI Agents}, \textbf{Agentic Workflows}, \textbf{Reinforcement Learning}}
+    }}
+ \end{itemize}
+
+
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Byldd (Software Engineer)}{Aug 2024 -- Aug 2026}
+      {New York, 10003, United States}{Remote}
+      \resumeItemListStart
+
+
+
+\resumeItem{Built an \textbf{admin Next.js dashboard} for the medical networking platform, surfacing engagement analytics — DAU, match/response rates — across \textbf{20+ community groups}, enabling data-driven decisions and \textbf{data labeling} workflows for retention and group performance}
+
+\resumeItem{Built a \textbf{two-sided live tracking system} using \textbf{React }, \textbf{Python}, and \textbf{WebSockets} — \textbf{Google Navigation SDK} for washer-side routing, real-time location updates for user-side tracking — \textbf{delivered 4 days ahead} of estimated timeline, demonstrating \textbf{independent work} and attention to detail}
+\resumeItem{Designed \textbf{ MongoDB} schemas and \textbf{Python REST APIs} for user session management and data storage -- optimized query performance by \textbf{$\sim$ 40\%} through indexing and schema restructuring, ensuring high \textbf{code quality} standards}
+\resumeItem{Diagnosed a performance bottleneck via load testing with \textbf{Artillery} (1,000 reqs @ 50 req/s), then implemented \textbf{Redis caching} — cut avg response time \textbf{123.8ms → 1.7ms} (~73x) and P95 latency \textbf{290ms → 1ms}}
+\resumeItem{Engineered an \textbf{agentic workflow} using \textbf{BullMQ} + \textbf{Redis} to automate data ingestion and \textbf{LLM}-based lead scoring — implemented \textbf{prompt engineering} for accurate intent classification, reducing manual review time by \textbf{~10 hrs/week}}
+\resumeItem{Developed \textbf{AI-powered chat agents} for smart replies and context-aware conversation starters, integrating \textbf{LLM} APIs to serve \textbf{500+ daily active users} in a production \textbf{React Native} medical app, ensuring \textbf{accuracy} and \textbf{reliability} of \textbf{AI-generated outputs}}
+
+      \resumeItemListEnd 
+
+    
+
+    % \resumeSubheading
+    %   {Hormone Insight Pvt. Ltd (Software Engineer Intern)}{Aug 2024 -- Sep 2024}
+    %   {Washington, USA}{Remote}
+    %   \resumeItemListStart
+    %    \resumeItem{Built and integrated \textbf{React Native} frontend components with \textbf{Node.js} auth APIs -- implemented JWT-based login flow, reduced onboarding page load time by 20\%, and fixed 3 critical user flow bugs}
+    %        \resumeItem{Built and integrated \textbf{React Native} frontend components with \textbf{Node.js} auth APIs -- implemented }
+    %   \resumeItemListEnd   
+
+    \resumeSubheading
+  {HashedBit Innovations (Software Engineer Intern)}{Jun 2024 -- Jul 2024}
+  {Remote}{}
+  \resumeItemListStart
+\resumeItem{Architected \textbf{Next.js} modules and \textbf{REST APIs} for a hotel management system, designing \textbf{structured workflows} for booking and operations, which optimized \textbf{data analysis} pipelines and cut redundant frontend-backend interactions by \textbf{~30\%}}
+    \resumeItem{Optimized \textbf{SQL} queries for \textbf{data analysis} and reporting, applying \textbf{logical reasoning} to identify performance bottlenecks, improving query execution efficiency by \textbf{~25\%} and reducing feature turnaround time by \textbf{~20\%}}
+  \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+
+     \resumeProjectHeading
+{\textbf{Research Copilot} $|$ \emph{Python, FastAPI, LangGraph, PostgreSQL, Redis, pgvector} $|$ \href{https://github.com/Nayab-Sarfaraj/research-copilot-server}{\textcolor{black}{\underline{GitHub}}}}{2026}
+
+\resumeItemListStart
+
+\resumeItem{Built an \textbf{agentic research pipeline} using \textbf{LangGraph} that autonomously plans queries, executes tool use for source retrieval, and generates structured reports, demonstrating robust \textbf{logical reasoning} and \textbf{agentic workflows}}
+
+\resumeItem{Developed a \textbf{FastAPI backend} with layered \textbf{service/repository architecture}, Pydantic validation, SQLAlchemy, and PostgreSQL to ensure \textbf{reliability} and \textbf{accuracy} in data persistence for \textbf{AI agent} interactions}
+
+\resumeItem{Implemented \textbf{RAG with pgvector} to retrieve relevant document context, enhancing \textbf{Large Language Model} output \textbf{relevance} and \textbf{completeness} for source-grounded responses}
+
+\resumeItem{Built an \textbf{asynchronous research execution pipeline} using \textbf{Redis and background workers}, with job states, retries, and streaming progress updates to ensure \textbf{automation} of complex multi-step \textbf{AI agent} tasks}
+
+
+\resumeItemListEnd
+
+       \resumeProjectHeading
+    {\textbf{InstaCap} $|$ \emph{\textbf{Next.js}, BullMq, Redis, Remotion, MongoDB} $|$ \href{https://github.com/Nayab-Sarfaraj/caption-ai}{\textcolor{black}{\underline{GitHub}}} $|$ \href{https://getinstacap.com/}{\textcolor{black}{\underline{ Live Link}}}}{June 2026}
+    \resumeItemListStart
+    \resumeItem{Architected an async \textbf{data pipeline} with \textbf{BullMQ} on \textbf{AWS EC2}, with video rendering on \textbf{AWS Lambda}, Next.js deployed on \textbf{Vercel}, Cloudflare R2 for storage, and Clerk for authentication}
+       \resumeItem{Built an AI \textbf{caption pipeline} using \textbf{Deepgram} for speech-to-text and \textbf{Remotion} for video rendering — live product with \textbf{25 users} and \textbf{~45 videos} rendered}
+
+    \resumeItemListEnd
+    
+            \resumeProjectHeading
+        {\textbf{Auto AI Shorts} $|$ \emph{React Native, Express.js, Remotion, Inngest, Mongoose} $|$ \href{https://github.com/Nayab-Sarfaraj/ai-youtube-shorts-backend}{\textcolor{black}{\underline{GitHub}}} $|$     \href{https://play.google.com/store/apps/details?id=com.alishanbyldd.AutoAIShorts}{\textcolor{black}{\underline{ Live Link}}}}{Apr 2025}
+          \resumeItemListStart
+           \resumeItem{Built a fully automated \textbf{short-form video pipeline} using \textbf{Inngest} async step functions — \textbf{orchestrates script → audio → image → video → render} compilation end-to-end with \textbf{zero manual steps}, showcasing \textbf{automation} and workflow design}
+            \resumeItem{Integrated an LLM to transform user prompts into structured video scripts, applying \textbf{prompt engineering} techniques to ensure \textbf{accuracy} and \textbf{relevance} of generated content}
+            
+         
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+    {\textbf{AI Court} $|$ \emph{\textbf{React Native}, FastAPI, LangGraph, LangChain, Pydantic} $|$ \href{https://github.com/Nayab-Sarfaraj/alibi-server}{\textcolor{black}{\underline{GitHub}}}}{Sept 2026}
+    \resumeItemListStart
+    \resumeItem{Designed a \textbf{LangGraph} agentic \textbf{AI evaluation} judge that reviews screenshot/file evidence, applies \textbf{rubrics}, and returns \textbf{Pydantic}-validated rulings with a live favor score, incorporating \textbf{code quality} judgments and a \textbf{LangSmith} eval set to track verdict quality and \textbf{benchmark} performance}
+       \resumeItem{Shipped a cross-platform \textbf{React Native} + \textbf{FastAPI} app with turn-based multiplayer disputes and \textbf{RevenueCat} paywalls for judge personas }
+
+    \resumeItemListEnd
+
+    \resumeProjectHeading
+{\textbf{TaskFlow} $|$ \emph{\textbf{FastAPI}, PostgreSQL, Redis Streams, Docker, Prometheus, Grafana} $|$ \href{https://github.com/Nayab-Sarfaraj/TaskFlow}{\textcolor{black}{\underline{GitHub}}}}{2026}
+\resumeItemListStart
+    \resumeItem{Engineered a \textbf{distributed background job processing system} using \textbf{FastAPI}, \textbf{PostgreSQL}, and \textbf{Redis Streams}, implementing a \textbf{transactional outbox}, idempotency, and consumer groups for reliable \textbf{at-least-once delivery} across concurrent workers}
+    \resumeItem{Implemented \textbf{distributed worker leases}, heartbeat-based crash recovery, exponential backoff retries, and \textbf{multi-tenant isolation} with API-key authentication and Redis rate limiting; integrated \textbf{Prometheus}, \textbf{Grafana}, and \textbf{Locust} for observability and load testing}
+\resumeItemListEnd
+
+      \resumeProjectHeading
+    {\textbf{Multi-Agent AI Chat System} $|$ \emph{\textbf{FastAPI}, LangChain, Redis, Elasticsearch, Next.js, TypeScript} }{Aug 2026}
+    \resumeItemListStart
+    \resumeItem{Built a \textbf{multi-agent} chat system with a supervisor agent routing between search and summarization agents, using \textbf{LangChain} and \textbf{HuggingFace} models to answer questions over user-uploaded documents}
+       \resumeItem{Implemented document ingestion with \textbf{Elasticsearch} retrieval and \textbf{Redis}-backed conversation memory behind a \textbf{FastAPI} backend, with a \textbf{Next.js 15} (TypeScript, Tailwind) chat frontend}
+
+    \resumeItemListEnd
+
+
+     
+
+     
+    \resumeSubHeadingListEnd
+
+
+
+%
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Dr. A.P.J. Abdul Kalam Technical University}{Lucknow, UP}
+      {B.Tech. in Computer Science and Engineering}{}
+   
+  \resumeSubHeadingListEnd
+
+
+%-------------------------------------------
+\end{document}

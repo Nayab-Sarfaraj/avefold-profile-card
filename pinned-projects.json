@@ -1,0 +1,124 @@
+{
+  "githubUsername": "Nayab-Sarfaraj",
+  "profileUrl": "https://github.com/Nayab-Sarfaraj",
+  "pinnedProjects": [
+    {
+      "name": "TaskFlow",
+      "title": "Enterprise Distributed Background Job Processing System",
+      "description": "A fault-tolerant, distributed background job processing system built with FastAPI, PostgreSQL, and Redis Streams. Features transactional outbox, idempotency, distributed workers, automatic retries, crash recovery, tenant isolation, and real-time observability.",
+      "githubUrl": "https://github.com/Nayab-Sarfaraj/TaskFlow",
+      "liveUrl": null,
+      "primaryLanguage": "Python",
+      "stars": 1,
+      "forks": 0,
+      "topics": [
+        "background-jobs",
+        "distributed-systems",
+        "docker",
+        "fastapi",
+        "fault-tolerance",
+        "grafana",
+        "idempotency",
+        "job-queue",
+        "postgresql",
+        "prometheus"
+      ],
+      "highlights": [
+        "Transactional Outbox",
+        "Distributed Leases",
+        "Auto-Recovery",
+        "Strict Tenant Isolation",
+        "Full Observability (Prometheus & Grafana)"
+      ]
+    },
+    {
+      "name": "research-copilot-server",
+      "title": "Research Copilot",
+      "description": "Async AI research copilot that generates cited research reports from natural-language queries, live web search, and uploaded PDFs using LangGraph, Inngest, pgvector, and Groq.",
+      "githubUrl": "https://github.com/Nayab-Sarfaraj/research-copilot-server",
+      "liveUrl": null,
+      "primaryLanguage": "Python",
+      "stars": 1,
+      "forks": 0,
+      "topics": [
+        "agentic-ai",
+        "fastapi",
+        "inngest",
+        "langchain",
+        "langragh",
+        "pgvector",
+        "postgresql",
+        "rag-pipeline"
+      ],
+      "highlights": [
+        "Async AI research reports from PDFs + live web search",
+        "Agent planning, retrieval, and citation pipeline",
+        "Granular phase polling until completion"
+      ]
+    },
+    {
+      "name": "ai-youtube-shorts-backend",
+      "title": "Auto AI Shorts – Backend",
+      "description": "AI-powered video generation backend that turns a simple text prompt into a complete, captioned short using Gemini, ElevenLabs, Replicate, AssemblyAI, and Remotion Lambda, orchestrated with Inngest.",
+      "githubUrl": "https://github.com/Nayab-Sarfaraj/ai-youtube-shorts-backend",
+      "liveUrl": "https://ai-youtube-shorts-backend-rho.vercel.app",
+      "primaryLanguage": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "highlights": [
+        "Node.js 20.x & Express 5.x",
+        "MongoDB 8.x & Inngest event-driven orchestration",
+        "Gemini, ElevenLabs, Replicate, AssemblyAI & Remotion Lambda"
+      ]
+    },
+    {
+      "name": "caption-generator",
+      "title": "Instacap",
+      "description": "AI-powered video captioning platform that turns MP4/MOV videos into polished, word-level animated captions with 32 customizable styles. Built with Next.js, Remotion, Deepgram, BullMQ, Redis, MongoDB, and Cloudflare R2.",
+      "githubUrl": "https://github.com/Nayab-Sarfaraj/caption-generator",
+      "liveUrl": "https://getinstacap.com/?utm_source=git&utm_medium=portfolio&utm_campaign=job_application",
+      "primaryLanguage": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "highlights": [
+        "Word-by-word animated captions rendered as React components",
+        "32 customizable caption styles",
+        "Next.js 16, Remotion 4, Deepgram, BullMQ, Redis, MongoDB & Cloudflare R2"
+      ]
+    },
+    {
+      "name": "Geofencing",
+      "title": "Geofencing Vehicle Tracking System",
+      "description": "Real-time vehicle tracking and geofencing platform with custom map zones, GPS tracking, and instant WebSocket alerts for boundary violations.",
+      "githubUrl": "https://github.com/Nayab-Sarfaraj/Geofencing",
+      "liveUrl": "https://geofencing-delta.vercel.app",
+      "primaryLanguage": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "highlights": [
+        "Custom polygon geofence zones on an interactive map",
+        "Real-time GPS tracking & instant WebSocket boundary alerts",
+        "Includes video demo and live frontend deployment"
+      ]
+    },
+    {
+      "name": "discord-bot",
+      "title": "Discord Slash-Command Bot + Admin Dashboard",
+      "description": "Production-ready full-stack Discord bot with real-time admin dashboard, secure authentication, background job processing, Slack integration, and AI-powered issue triage.",
+      "githubUrl": "https://github.com/Nayab-Sarfaraj/discord-bot",
+      "liveUrl": "https://discord-bot-virid-two.vercel.app",
+      "primaryLanguage": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "highlights": [
+        "Ed25519 signature verification & slash commands (/report, /status)",
+        "Background queue mirroring notifications to Slack",
+        "Password-protected real-time admin dashboard & AI issue triage"
+      ]
+    }
+  ]
+}
